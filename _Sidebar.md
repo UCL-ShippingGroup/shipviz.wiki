@@ -1,0 +1,2 @@
+* CartoDB
+* QGIS
