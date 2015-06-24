@@ -1,15 +1,15 @@
 ###Requirements
 
 ```
+#UTF-8
+echo -e 'LANG=en_US.UTF-8\nLC_ALL=en_US.UTF-8' | sudo tee /etc/default/locale
+source /etc/default/locale
+
 #GIT
 sudo apt-get -y install git
 
 #VIM
 sudo apt-get -y install vim
-
-#UTF-8
-echo -e 'LANG=en_US.UTF-8\nLC_ALL=en_US.UTF-8' | sudo tee /etc/default/locale
-source /etc/default/locale
 
 #MAKE
 sudo apt-get install -y build-essential checkinstall 
@@ -105,25 +105,9 @@ cd cartodb-postgresql
 git checkout cdb
 sudo make all install
 sudo PGUSER=postgres make installcheck # to run tests
-```
-
- * If test fails, try:
-  ```
- cd /tmp
-git clone https://github.com/CartoDB/pg_schema_triggers.git
-cd pg_schema_triggers
-sudo make all install PGUSER=postgres
-sudo make installcheck PGUSER=postgres # to run tests
-cd ..
-git clone https://github.com/CartoDB/cartodb-postgresql.git
-cd cartodb-postgresql
-git checkout cdb
-sudo make all install
+sudo echo "shared_preload_libraries = 'schema_triggers.so'" >> /etc/postgresql/9.3/main/postgresql.con
+sudo service postgresql restart # restart postgres
 sudo PGUSER=postgres make installcheck # to run tests
 ```
-
-
-
-
 
 
