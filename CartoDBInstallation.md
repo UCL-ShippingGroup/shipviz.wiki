@@ -23,7 +23,7 @@ sudo apt-get update
 
 1. Install tools
 
-```
+ ```
 #UTF-8
 echo -e 'LANG=en_US.UTF-8\nLC_ALL=en_US.UTF-8' | sudo tee /etc/default/locale
 source /etc/default/locale
