@@ -2,6 +2,6 @@ Welcome to the ShipViz wiki!
 
 I'll add some notes on different things that I try to visualize AIS data:
 
-* I've written [some instructions to install an instance of CartoDB]() based on what I had to do in my Ubuntu 14.04 Virtual Machine. 
+* I've written [some instructions to install an instance of CartoDB](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBInstallation) based on what I had to do in my Ubuntu 14.04 Virtual Machine. 
 
 * Also, please check out [the official repo and instructions to install CartoDB](https://github.com/CartoDB/cartodb) in an Ubuntu 12 machine. They are OK, but mine are more up to date.
