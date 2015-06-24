@@ -70,6 +70,7 @@ sudo sed -i -- 's/peer/trust/g' /etc/postgresql/9.3/main/pg_hba.conf
 
 #Restart postgres: 
 sudo /etc/init.d/postgresql restart
+
 ```
 
 1. Install PostGIS
@@ -83,7 +84,7 @@ sudo ./configure --with-raster --with-topology
 sudo make
 sudo make install
 
-sudo su - postgres
+sudo su postgres <<'EOF'
 POSTGIS_SQL_PATH=`pg_config --sharedir`/contrib/postgis-2.1
 createdb -E UTF8 template_postgis
 createlang -d template_postgis plpgsql
@@ -93,21 +94,38 @@ psql -d template_postgis -c "CREATE EXTENSION postgis_topology"
 psql -d template_postgis -c "GRANT ALL ON geometry_columns TO PUBLIC;"
 psql -d template_postgis -c "GRANT ALL ON spatial_ref_sys TO PUBLIC;"
 exit
+EOF
 
 cd /tmp
 git clone https://github.com/CartoDB/pg_schema_triggers.git
 cd pg_schema_triggers
 sudo make all install PGUSER=postgres
 sudo make installcheck PGUSER=postgres # to run tests
+
 cd ..
 git clone https://github.com/CartoDB/cartodb-postgresql.git
 cd cartodb-postgresql
 git checkout cdb
 sudo make all install
-sudo PGUSER=postgres make installcheck # to run tests
-sudo echo "shared_preload_libraries = 'schema_triggers.so'" >> /etc/postgresql/9.3/main/postgresql.con
+echo "shared_preload_libraries = 'schema_triggers.so'" | sudo tee --append /etc/postgresql/9.3/main/postgresql.conf
 sudo service postgresql restart # restart postgres
 sudo PGUSER=postgres make installcheck # to run tests
+
 ```
 
+1. Ruby
 
+ ```
+#rbenv
+cd
+git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+source  ~/.bashrc
+
+#ruby-build plugin for rbenv
+git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+
+#bundler
+gem install bundler
+```
