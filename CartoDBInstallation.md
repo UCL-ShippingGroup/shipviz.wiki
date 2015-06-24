@@ -4,6 +4,9 @@
 #GIT
 sudo apt-get -y install git
 
+#VIM
+sudo apt-get -y install vim
+
 #UTF-8
 echo -e 'LANG=en_US.UTF-8\nLC_ALL=en_US.UTF-8' | sudo tee /etc/default/locale
 source /etc/default/locale
@@ -118,7 +121,6 @@ git checkout cdb
 sudo make all install
 sudo PGUSER=postgres make installcheck # to run tests
 ```
-
 
 
 
