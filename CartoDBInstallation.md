@@ -35,8 +35,6 @@ sudo apt-get install -y proj-bin proj-data libproj-dev
 #NODEJS
 sudo apt-get install -y nodejs-legacy
 
-
-
 #REDIS SERVER
 sudo apt-get install -y redis-server
 
