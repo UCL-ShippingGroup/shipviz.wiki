@@ -32,6 +32,28 @@ sudo apt-get install -y libjson0 python-simplejson libjson0-dev
 #PROJ4
 sudo apt-get install -y proj-bin proj-data libproj-dev
 
+#NODEJS
+sudo apt-get install -y nodejs-legacy
+
+
+
+#REDIS SERVER
+sudo apt-get install -y redis-server
+
+#PYTHON 
+sudo apt-get install -y python2.7-dev
+sudo apt-get install -y python-setuptools
+
+#MapNik
+sudo apt-get install -y libmapnik-dev python-mapnik mapnik-utils
+
+#ImageMagick
+sudo apt-get install -y imagemagick
+
+#Varnish - no access to versions  < 3.x needed by CartoDB
+#sudo apt-get install -y varnish=2.1.5.1-cdb1 #or any version <3.x
+
+
 
 ```
 
@@ -55,6 +77,8 @@ sudo add-apt-repository -y ppa:cartodb/mapnik
 sudo add-apt-repository -y ppa:cartodb/nodejs
 sudo add-apt-repository -y ppa:cartodb/redis
 sudo add-apt-repository -y ppa:cartodb/postgresql-9.3
+sudo add-apt-repository -y ppa:cartodb/nodejs-010
+sudo add-apt-repository  ppa:cartodb/varnish
 sudo apt-get update
 ```
 
@@ -131,6 +155,42 @@ source  ~/.bashrc
 #ruby-build plugin for rbenv
 git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
 
+#ruby 1.9.3-p551 needed by CartoDB
+rbenv install 1.9.3-p551
+
 #bundler
+rbenv local 1.9.3-p551
 gem install bundler
+```
+
+1. NVM for NodeJS
+
+```
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.25.4/install.sh | bash
+
+#E.g.:
+nvm install v0.10
+nvm use 0.10
+```
+
+1. Python
+
+```
+sudo su <<'EOF'
+apt-get install python-setuptools
+easy_install pip
+export CPLUS_INCLUDE_PATH=/usr/include/gdal
+export C_INCLUDE_PATH=/usr/include/gdal
+pip install --no-use-wheel -r python_requirements.txt
+exit
+EOF
+
+
+```
+
+1. Raster import support 
+
+```
+sudo ln -s /usr/local/src/postgis-2.1.7/raster/loader/raster2pgsql /usr/bin/
+sudo chown 501:staff /usr/local/src/postgis-2.1.7/raster/loader/.libs
 ```
