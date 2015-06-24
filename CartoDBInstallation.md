@@ -74,7 +74,7 @@ sudo apt-get install -y imagemagick
 #Varnish - no access to versions  < 3.x needed by CartoDB
 #sudo apt-get install -y varnish=2.1.5.1-cdb1 #or any version <3.x
 
-```
+ ```
 
 
 
@@ -103,7 +103,7 @@ cd postgis-2.1.7
 sudo ./configure --with-raster --with-topology
 sudo make
 sudo make install
-```
+ ```
 
  ```
 sudo su postgres <<'EOF'
@@ -117,7 +117,7 @@ psql -d template_postgis -c "GRANT ALL ON geometry_columns TO PUBLIC;"
 psql -d template_postgis -c "GRANT ALL ON spatial_ref_sys TO PUBLIC;"
 exit
 EOF
-```
+ ```
 
  ```
 cd /tmp
@@ -125,7 +125,7 @@ git clone https://github.com/CartoDB/pg_schema_triggers.git
 cd pg_schema_triggers
 sudo make all install PGUSER=postgres
 sudo make installcheck PGUSER=postgres # to run tests
-```
+ ```
 
  ```
 cd ..
@@ -136,7 +136,7 @@ sudo make all install
 echo "shared_preload_libraries = 'schema_triggers.so'" | sudo tee --append /etc/postgresql/9.3/main/postgresql.conf
 sudo service postgresql restart # restart postgres
 sudo PGUSER=postgres make installcheck # to run tests
-```
+ ```
 
 
 1. Install Ruby
@@ -157,21 +157,21 @@ rbenv install 1.9.3-p551
 #bundler
 rbenv local 1.9.3-p551
 gem install bundler
-```
+ ```
 
 1. NVM for NodeJS
 
-```
+ ```
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.25.4/install.sh | bash
 
 #E.g.:
 nvm install v0.10
 nvm use 0.10
-```
+ ```
 
 1. Install Python
 
-```
+ ```
 sudo su <<'EOF'
 apt-get install python-setuptools
 easy_install pip
@@ -181,11 +181,11 @@ pip install --no-use-wheel -r python_requirements.txt
 exit
 EOF
 
-```
+ ```
 
 1. Configure raster import support 
 
-```
+ ```
 sudo ln -s /usr/local/src/postgis-2.1.7/raster/loader/raster2pgsql /usr/bin/
 sudo chown 501:staff /usr/local/src/postgis-2.1.7/raster/loader/.libs
 ```
