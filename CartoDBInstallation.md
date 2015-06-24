@@ -1,1 +1,35 @@
-Here I'll add the instructions.
+###Requirements
+
+```
+sudo apt-get install git
+
+```
+
+###Installation
+
+1. Download repo
+ 
+ ``` 
+cd
+git clone --recursive https://github.com/CartoDB/cartodb.git
+ ```
+
+1. Install PPAs
+
+ ```
+sudo apt-get update
+sudo apt-get install python-software-properties
+sudo add-apt-repository ppa:cartodb/base
+sudo add-apt-repository ppa:cartodb/gis
+sudo add-apt-repository ppa:cartodb/mapnik
+sudo add-apt-repository ppa:cartodb/nodejs
+sudo add-apt-repository ppa:cartodb/redis
+sudo add-apt-repository  ppa:cartodb/postgresql-9.3
+sudo apt-get update
+```
+
+
+
+
+
+
