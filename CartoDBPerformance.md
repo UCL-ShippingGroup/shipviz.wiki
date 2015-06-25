@@ -24,11 +24,11 @@ Points | Vessels | Ingestion time | Vis Quality | CartoDB dataset size | Comment
 800K | 202 | 4.5m | Slowish to load | 109MB | | [vessels800K.csv](https://github.com/UCL-ShippingGroup/shipviz/blob/master/cartoDB/utils/sample_data/vessels800k.csv)
 900K | 218 | 5m | Slowish to load | 126MB | | [vessels900K.csv](https://github.com/UCL-ShippingGroup/shipviz/blob/master/cartoDB/utils/sample_data/vessels900k.csv) 
 1000K | 237 | 5.5m | Slowish to load | 154MB | | vessels1000K.csv
-1500K | 328 | 7m | Slowish to load, some tiles empty unless zooming in | 226MB | | vessels1500K.csv
-2000K | 400 | 9m | Slowish to load, some tiles empty unless zooming in | 300MB | | vessels2000K.csv
-2500K | | 9m | Slowish to load, some tiles empty unless zooming in |  | | vessels2500K.csv
-3000K |  |  | Slowish to load, some tiles empty unless zooming in |  | | vessels3000K.csv
-3500K | |  | Slowish to load, some tiles empty unless zooming in |  | | vessels3500K.csv
-4000K |  |  | Slowish to load, some tiles empty unless zooming in |  | | vessels4000K.csv
-4500K |  |  | Slowish to load, some tiles empty unless zooming in |  | | vessels4500K.csv
-5000K |  |  | Slowish to load, some tiles empty unless zooming in |  | | vessels5000K.csv
+1500K | 328 | 7m | Slow to load | 226MB | Some tiles empty unless zooming in | vessels1500K.csv
+2000K | 400 | 9m | Slow to load | 300MB | Some tiles empty unless zooming in | vessels2000K.csv
+2500K | |  |  |  | | vessels2500K.csv
+3000K |  |  |  |  | | vessels3000K.csv
+3500K | |  | |  |  | vessels3500K.csv
+4000K |  |  |  |  |  | vessels4000K.csv
+4500K |  |  |  |  | | vessels4500K.csv
+5000K |  |  |  |  | | vessels5000K.csv
