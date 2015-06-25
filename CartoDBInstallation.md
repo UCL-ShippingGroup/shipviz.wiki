@@ -4,7 +4,7 @@ To __install and run an instance of CartoDB__ in a Ubuntu 14.04 vanilla machine,
 ```
 sudo apt-get install -y git
 git clone https://github.com/UCL-ShippingGroup/shipviz ~/shipviz
-cd ~/shipviz/cartodb/cartoDB/utils/installation
+cd ~/shipviz/cartoDB/utils/installation/
 ./cartoDB_install.sh
 [sudo] ./cartoDB_run.sh
 ```
