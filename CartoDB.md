@@ -2,4 +2,4 @@
 
 * [CartoDB repo and official installation instructions](https://github.com/CartoDB/cartodb).
 
-* Some [[CartoDB Performance]] with ShipViz data.
+* Some [CartoDB Performance](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBPerformance) with ShipViz data.
