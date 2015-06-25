@@ -9,6 +9,7 @@ cd ~/shipviz/cartodb/cartoDB/utils/installation
 [sudo] ./cartoDB_run.sh
 ```
 
+These are the detailed instructions:
 
 1. Download CartoDB repo
  
