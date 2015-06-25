@@ -195,6 +195,26 @@ sudo ln -s /usr/local/src/postgis-2.1.7/raster/loader/raster2pgsql /usr/bin/
 sudo chown 501:staff /usr/local/src/postgis-2.1.7/raster/loader/.libs
 ```
 
+1. Install CartoDB SQL API:
+
+```
+git clone git://github.com/CartoDB/CartoDB-SQL-API.git $HOME/CartoDB-SQL-API
+cd $HOME/CartoDB-SQL-API
+git checkout master
+npm install
+cp config/environments/development.js.example config/environments/development.js
+```
+
+1. Install Windshaft:
+
+```
+git clone git://github.com/CartoDB/Windshaft-cartodb.git $HOME/Windshaft-cartodb
+cd $HOME/Windshaft-cartodb
+git checkout master
+npm install
+cp config/environments/development.js.example config/environments/development.js
+```
+
 1. Run CartoDB!
 
  ```
@@ -205,12 +225,6 @@ node app.js development &
 #Run Windshaft
 cd $HOME/Windshaft-cartodb
 node app.js development &
-
-#Needed later
-export SUBDOMAIN=development
-
-# Enter the `cartodb` directory.
-cd cartodb
 
 #Run Redis Server
 redis-server &
@@ -223,20 +237,21 @@ bundle install
 cp $HOME/cartodb/config/app_config.yml.sample $HOME/cartodb/config/app_config.yml
 
 #Configure database details
-cp $HOME/config/database.yml.sample $HOME/config/database.yml
+cp $HOME/cartodb/config/database.yml.sample $HOME/cartodb/config/database.yml
 
 #Add entries to /etc/hosts needed in development
 echo "127.0.0.1 ${SUBDOMAIN}.localhost.lan" | sudo tee -a /etc/hosts
 
 #Create a development user
-sh script/create_dev_user ${SUBDOMAIN}
+sh  $HOME/cartodb/script/create_dev_user development development development r.alegre@ucl.ac.uk
 
 #Start the resque daemon (needed for import jobs):
-bundle exec script/resque &
+bundle exec  $HOME/cartodb/script/resque &
 
 #Finally, start the CartoDB development server on port 3000:
 bundle exec rails s -p 3000 &
                                         
 #Open with Firefox 
 firefox http://development.localhost.lan:3000/dashboard 
+
 ```
