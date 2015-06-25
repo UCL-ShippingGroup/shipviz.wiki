@@ -1,16 +1,15 @@
 Some test files with a different number of rows can be found [here](https://github.com/UCL-ShippingGroup/shipviz/tree/master/cartoDB/utils/sample_data).
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
+
+Note: Files > 100MB can't be uploaded to GitHub, so the biggest csv files can't be uploaded.
+
+Note: Configuration on max rows, max file size, max concurrent ingestiongs, etc can be changed with:
+
+```
+ rake cartodb:set_custom_limits_for_user[development,157286400000,10000000,10] 
+```
+
+No need to restart server or anything.
+
 I'm testing several ingestions and these are the results so far:
 
 Points | Vessels | Ingestion time | Vis Quality | CartoDB dataset size | Comments | File 
@@ -33,13 +32,3 @@ Points | Vessels | Ingestion time | Vis Quality | CartoDB dataset size | Comment
 4000K |  |  | Slowish to load, some tiles empty unless zooming in |  | | vessels4000K.csv
 4500K |  |  | Slowish to load, some tiles empty unless zooming in |  | | vessels4500K.csv
 5000K |  |  | Slowish to load, some tiles empty unless zooming in |  | | vessels5000K.csv
-
-Note: Files > 100MB can't be uploaded to GitHub, so the biggest csv files can't be uploaded.
-
-Note: Configuration on max rows, max file size, max concurrent ingestiongs, etc can be changed with:
-
-```
- rake cartodb:set_custom_limits_for_user[development,157286400000,10000000,10] 
-```
-
-No need to restart server or anything.
