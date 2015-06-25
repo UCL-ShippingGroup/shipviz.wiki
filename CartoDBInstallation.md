@@ -1,5 +1,5 @@
-See all related scripts [here](https://github.com/UCL-ShippingGroup/shipviz/tree/master/cartoDB/utils/installation).
-To install and run an instance of CartoDB in a Ubuntu 14.04 vanilla machine, you can do the following:
+See __all related scripts__ [here](https://github.com/UCL-ShippingGroup/shipviz/tree/master/cartoDB/utils/installation).
+To __install and run an instance of CartoDB__ in a Ubuntu 14.04 vanilla machine, you can do the following:
 
 ```
 sudo apt-get install -y git
@@ -9,16 +9,16 @@ cd ~/shipviz/cartodb/cartoDB/utils/installation
 [sudo] ./cartoDB_run.sh
 ```
 
-These are the detailed instructions:
+These are the __detailed instructions__:
 
-1. Download CartoDB repo
+1. __Download CartoDB repo__:
  
  ``` 
 cd
 git clone --recursive https://github.com/CartoDB/cartodb.git
  ```
 
-1. Install PPAs
+1. __Install PPAs__:
 
  ```
 sudo apt-get update
@@ -34,7 +34,7 @@ sudo add-apt-repository -y ppa:cartodb/varnish
 sudo apt-get update
 ```
 
-1. Install tools
+1. __Install requirements__:
 
  ```
 #UTF-8
@@ -96,7 +96,7 @@ sudo apt-get install -y imagemagick
 
 
 
-1. Install PostgreSQL
+1. __Install PostgreSQL__:
 
  ```
 sudo apt-get install -y postgresql-9.3 postgresql-client-9.3 postgresql-contrib-9.3 postgresql-server-dev-9.3
@@ -111,7 +111,7 @@ sudo /etc/init.d/postgresql restart
 
  ```
 
-1. Install PostGIS
+1. __Install PostGIS__:
 
  ```
 cd /usr/local/src
@@ -157,14 +157,15 @@ sudo PGUSER=postgres make installcheck # to run tests
  ```
 
 
-1. Install Ruby
+1. __Install Ruby__:
 
  ```
 #rbenv
 git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
 echo 'eval "$(rbenv init -)"' >> ~/.bashrc
-source  ~/.bashrc
+export PATH="$HOME/.rbenv/bin:$PATH"
+eval "$(rbenv init -)"
 
 #ruby-build plugin for rbenv
 git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
@@ -177,17 +178,17 @@ rbenv local 1.9.3-p551
 gem install bundler
  ```
 
-1. NVM for NodeJS
+1. __NVM for NodeJS__ (might need restarting the terminal):
 
  ```
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.25.4/install.sh | bash
 
 #E.g.:
-nvm install v0.10
-nvm use 0.10
+#nvm install v0.10
+#nvm use 0.10
  ```
 
-1. Install Python
+1. __Install Python__:
 
  ```
 sudo su <<'EOF'
@@ -201,14 +202,14 @@ EOF
 
  ```
 
-1. Configure raster import support 
+1. __Configure raster import support__:
 
  ```
 sudo ln -s /usr/local/src/postgis-2.1.7/raster/loader/raster2pgsql /usr/bin/
 sudo chown 501:staff /usr/local/src/postgis-2.1.7/raster/loader/.libs
 ```
 
-1. Install CartoDB SQL API:
+1. __Install CartoDB SQL API__:
 
  ```
 git clone git://github.com/CartoDB/CartoDB-SQL-API.git $HOME/CartoDB-SQL-API
@@ -218,7 +219,7 @@ npm install
 cp config/environments/development.js.example config/environments/development.js
 ```
 
-1. Install Windshaft:
+1. __Install Windshaft__:
 
  ```
 git clone git://github.com/CartoDB/Windshaft-cartodb.git $HOME/Windshaft-cartodb
@@ -228,7 +229,7 @@ npm install
 cp config/environments/development.js.example config/environments/development.js
 ```
 
-1. Run CartoDB!
+1. __Run CartoDB!__
 
  ```
 #Run CartoDB SQL API
