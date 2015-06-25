@@ -192,7 +192,7 @@ sudo chown 501:staff /usr/local/src/postgis-2.1.7/raster/loader/.libs
 
 1. Run CartoDB!
 
-```
+ ```
 #Run CartoDB SQL API
 cd $HOME/CartoDB-SQL-API
 node app.js development &
