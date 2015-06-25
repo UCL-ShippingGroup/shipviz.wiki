@@ -1,5 +1,5 @@
 See all related scripts [here](https://github.com/UCL-ShippingGroup/shipviz/tree/master/cartoDB/utils/installation).
-To run it in a Ubuntu 14.04 vanilla VM, do the following:
+To install and run an instance of CartoDB in a Ubuntu 14.04 vanilla machine, you can do the following:
 
 ```
 sudo apt-get install -y git
