@@ -26,9 +26,8 @@ Points | Vessels | Ingestion time | Vis Quality | CartoDB dataset size | Comment
 1000K | 237 | 5.5m | Slowish to load | 154MB | | vessels1000K.csv
 1500K | 328 | 7m | Slow to load | 226MB | Some tiles empty unless zooming in | vessels1500K.csv
 2000K | 400 | 9m | Slow to load | 300MB | Some tiles empty unless zooming in | vessels2000K.csv
-2500K | |  |  |  | | vessels2500K.csv
-3000K |  |  |  |  | | vessels3000K.csv
-3500K | |  | |  |  | vessels3500K.csv
-4000K |  |  |  |  |  | vessels4000K.csv
+2500K | 531 |  | Slow to load | 378MB | Some tiles don't show all the data | vessels2500K.csv
+3000K | 636 |  | Slow to load | 453MB | Some tiles don't show all the data | vessels3000K.csv
+4000K | 936 | 30m | Slow to load | 635MB | missing data unless zooming in - unreliable | vessels4000K.csv
 4500K |  |  |  |  | | vessels4500K.csv
 5000K |  |  |  |  | | vessels5000K.csv
