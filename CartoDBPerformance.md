@@ -1,5 +1,16 @@
 Some test files with a different number of rows can be found [here](https://github.com/UCL-ShippingGroup/shipviz/tree/master/cartoDB/utils/sample_data).
-
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
 I'm testing several ingestions and these are the results so far:
 
 Points | Vessels | Ingestion time | Vis Quality | CartoDB dataset size | Comments | File 
