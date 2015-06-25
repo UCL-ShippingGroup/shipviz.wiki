@@ -1,3 +1,15 @@
+See all related scripts [here](https://github.com/UCL-ShippingGroup/shipviz/tree/master/cartoDB/utils/installation).
+To run it in a Ubuntu 14.04 vanilla VM, do the following:
+
+```
+sudo apt-get install -y git
+git clone https://github.com/UCL-ShippingGroup/shipviz ~/shipviz
+cd ~/shipviz/cartodb/cartoDB/utils/installation
+./cartoDB_install.sh
+[sudo] ./cartoDB_run.sh
+```
+
+
 1. Download CartoDB repo
  
  ``` 
@@ -197,7 +209,7 @@ sudo chown 501:staff /usr/local/src/postgis-2.1.7/raster/loader/.libs
 
 1. Install CartoDB SQL API:
 
-```
+ ```
 git clone git://github.com/CartoDB/CartoDB-SQL-API.git $HOME/CartoDB-SQL-API
 cd $HOME/CartoDB-SQL-API
 git checkout master
@@ -207,7 +219,7 @@ cp config/environments/development.js.example config/environments/development.js
 
 1. Install Windshaft:
 
-```
+ ```
 git clone git://github.com/CartoDB/Windshaft-cartodb.git $HOME/Windshaft-cartodb
 cd $HOME/Windshaft-cartodb
 git checkout master
