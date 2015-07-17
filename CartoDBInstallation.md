@@ -27,6 +27,8 @@ This will open the browser automatically. If the page doesn't load, it might be 
 
 ```
 
+--------
+
 These are the __detailed instructions__:
 
 1. __Download CartoDB repo__:
