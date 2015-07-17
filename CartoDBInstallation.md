@@ -10,7 +10,7 @@ source ~/.bashrc
 ./cartoDB_run.sh
 ```
 
-If the connection is restored for whatever reason and CartoDB needs to be re-run, the best solution is to restart the virtual machine, open a terminal, and run:
+If the server connection is reset for whatever reason and **CartoDB needs to be re-run**, the best solution is to restart the virtual machine, open a terminal, and run:
 
 ```
 cd ~/shipviz/cartoDB/utils/installation/
