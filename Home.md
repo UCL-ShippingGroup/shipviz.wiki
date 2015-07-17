@@ -6,4 +6,4 @@ I'll add some notes on different things that I try to visualize AIS data:
 
 * Also, please check out [the official repo and instructions to install CartoDB](https://github.com/CartoDB/cartodb) in an Ubuntu 12 machine. They are OK, but mine are more up to date.
 
-There is a [tutorial](https://github.com/UCL-ShippingGroup/shipviz/wiki/ShipVizTutorial) available that runs through a number of use cases. All SQL snippets are acessible via the [SQL query collection](https://github.com/UCL-ShippingGroup/shipviz/wiki/SQLQueryCollection). 
+There is a [tutorial](https://github.com/UCL-ShippingGroup/shipviz/wiki/ShipVizTutorial) available that runs through a number of use cases. All SQL snippets are acessible via the [SQL query collection](https://github.com/UCL-ShippingGroup/shipviz/wiki/SQLQueryCollection), see links on the right-hand side.
