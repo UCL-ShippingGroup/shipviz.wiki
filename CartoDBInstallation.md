@@ -10,6 +10,23 @@ source ~/.bashrc
 ./cartoDB_run.sh
 ```
 
+If the connection is restored for whatever reason and CartoDB needs to be re-run, the best solution is to restart the virtual machine, open a terminal, and run:
+
+```
+cd ~/shipviz/cartoDB/utils/installation/
+./cartoDB_run.sh
+```
+
+This will open the browser automatically. If the page doesn't load, it might be because the server is taking a little longer to load, so wait for the terminal to display a message like:
+
+```
+** [12:08:56 2015-07-17] 4905: Checking imports
+** [12:08:56 2015-07-17] 4905: Checking users
+** [12:08:56 2015-07-17] 4905: Sleeping for 5.0 seconds
+** [12:08:56 2015-07-17] 4905: resque-1.25.2: Waiting for *
+
+```
+
 These are the __detailed instructions__:
 
 1. __Download CartoDB repo__:
