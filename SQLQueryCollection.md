@@ -1,5 +1,5 @@
-### Vesseltracks filtered by criteria from second table
-For this query we are using the tables `cartodb_minihourly` and `cartodb_minivessel`. The former provides data points of a vessel's trajectory and the latter static data about that vessel (with same identifier). The aim is to filter out all vesseltracks according to some static criteria, here deadweight tonnes.
+### Vessel tracks filtered by non-geospatial criteria (second table)
+For this query we are using the tables `cartodb_minihourly` and `cartodb_minivessel`. The former provides data points of a vessel's trajectory and the latter static data about that vessel (with same identifier). The aim is to filter out all vessel tracks according to some static criterion, here deadweight tonnes.
 
 ```
 SELECT * FROM 
