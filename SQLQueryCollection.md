@@ -1,2 +1,11 @@
-## Select vesseltracks according to static information supplied on a table
-For this query we are using the tables 
+### Vesseltracks filtered by criteria from second table
+For this query we are using the tables `cartodb_minihourly` and `cartodb_minivessel`. The former provides data points of a vessel's trajectory and the latter static data about that vessel (with same identifier). The aim is to filter out all vesseltracks according to some static criteria, here deadweight tonnes.
+
+```
+SELECT * FROM 
+	(SELECT * FROM cartodb_minihourly) as hs,
+	(SELECT identifier as id, vessel_group, dwt, teu, capacity, was_eu 
+	FROM cartodb_minivessel
+    	WHERE dwt <= 1200) as vd  	
+WHERE hs.identifier=vd.id
+```
