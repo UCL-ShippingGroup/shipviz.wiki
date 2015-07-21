@@ -3,9 +3,9 @@ For this query we are using the tables `cartodb_minihourly` and `cartodb_minives
 
 ```
 SELECT * FROM 
-	(SELECT * FROM cartodb_minihourly) as hs,
+	(SELECT * FROM cartodb_minihourly) as mh,
 	(SELECT identifier as id, vessel_group, dwt, teu, capacity, was_eu 
 	FROM cartodb_minivessel
-    	WHERE dwt <= 1200) as vd  	
-WHERE hs.identifier=vd.id
+    	WHERE dwt <= 1200) as mv  	
+WHERE mh.identifier=mv.id
 ```
