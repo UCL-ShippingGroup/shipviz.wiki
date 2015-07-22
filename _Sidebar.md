@@ -1,3 +1,4 @@
+* [[ShipViz use cases|ShipVizUseCases]]
 * [[CartoDB]]
 * [[QGIS]]
 * [[Tutorial|ShipVizTutorial]]
