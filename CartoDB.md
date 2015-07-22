@@ -7,5 +7,5 @@
 * Some CartoDB How-To notes:
  * How to [link points with lines](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBMakeline).
  * How to [import a shapefile](http://docs.cartodb.com/tutorials/import_shapefile_in_cartodb.html).
- * How to [configure CartoDB]() to have a more space and allow bigger data to be ingested.
+ * How to [configure CartoDB](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBConfig) to have a more space and allow bigger data to be ingested.
  * ...
