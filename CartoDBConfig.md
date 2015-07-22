@@ -10,3 +10,5 @@ rake cartodb:set_custom_limits_for_user[development,157286400000,10000000,10]
 ```
 
 See [this script for more config options](https://github.com/CartoDB/cartodb/blob/master/script/create_dev_user).
+
+Also executing ```rake -D``` from $HOME/cartodb, we can see the list of all rake tasks and a description of what they do.
