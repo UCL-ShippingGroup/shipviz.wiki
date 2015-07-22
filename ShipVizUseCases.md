@@ -14,3 +14,6 @@ The continents shapefile has been used to filter out the part of the ECAs that i
 
 That's it!
 
+These are the 6 ECAs displayed in QGIS:
+
+![ECAs_displayed_at_QGIS](https://raw.githubusercontent.com/UCL-ShippingGroup/shipviz/master/ECA/areas/ECAs_QGIS.png)
