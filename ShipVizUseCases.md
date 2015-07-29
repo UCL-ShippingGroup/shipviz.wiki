@@ -1,7 +1,7 @@
 Note this wiki is under construction.
 
 ###ECA areas 
-A shapefile containing the [US ECAs](http://www.imo.org/blast/blastDataHelper.asp?data_id=28815&filename=190%2860%29.pdf) and the [EU ECAs](http://www.atobviaconline.com/helpFiles/PortToPort/index.html?seca_and_eca_areas.htm) is needed to perform filtering on vessels who have cross the boundaries of those areas.
+A shapefile containing the [US ECAs](http://www.imo.org/blast/blastDataHelper.asp?data_id=28815&filename=190%2860%29.pdf) and the [EU ECAs](http://www.atobviaconline.com/helpFiles/PortToPort/index.html?seca_and_eca_areas.htm) is needed to perform filtering on vessels that have crossed the boundaries of those areas.
 
 Part of the process has been documented in [issue #17](https://github.com/UCL-ShippingGroup/shipviz/issues/17). The resultant shapefiles have been stored in [this repo](https://github.com/UCL-ShippingGroup/shipviz/tree/master/ECA/areas), together with the a shapefile describing continental land boundaries.
 
