@@ -12,7 +12,7 @@ So we start with a layer that contains the points describing the trajectory foll
 Now, in the SQL box, insert something like this:
 
 ```sql
-SELECT mmsi, ST_Makeline(the_geom order by time asc) AS the_eom
+SELECT mmsi, ST_Makeline(the_geom order by time asc) AS the_geom
 FROM hawaiian
 GROUP BY mmsi
 ```
