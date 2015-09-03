@@ -49,3 +49,12 @@ SELECT * FROM
      	OR eca = 'Baltic_Sea') AS shp
 WHERE ST_WITHIN(mh.the_geom_webmercator, shp.gwm)
 ```
+
+#### Create buffer around shapefile
+For this query we are using the table `ecas_no_continent`.
+
+```
+SELECT cartodb_id,
+ST_Transform(ST_Buffer(the_geom,1), 3857) as the_geom_webmercator
+FROM ecas_no_continent
+```
