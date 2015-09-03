@@ -17,6 +17,18 @@ The default user created by this scripts is called development. CartoDB creates 
 rake cartodb:set_custom_limits_for_user[development,157286400000,10000000,10]
 ```
 
+A utility that'd be nice to have if not already installed is PgAdmin3, to browse the contents of CartoDB databases. You can install it like this:
+
+```
+sudo apt-get install -y pgadmin3
+```
+
+And open it like this:
+
+```
+pgadmin3 &
+```
+
 If the server connection is reset for whatever reason and **CartoDB needs to be re-run**, the best solution is to restart the virtual machine, open a terminal, and run:
 
 ```
