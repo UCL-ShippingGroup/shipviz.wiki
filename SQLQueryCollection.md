@@ -3,7 +3,6 @@
 * `cartodb_minihourly.csv` provides data points of a vessel's trajectory, imported colomns are: 
     - `cartodb_id` (row number, created on data import by CartoDB)
     - `the_geom` (lon/lat pairs, created on data import by CartoDB)
-    - `eu_trip` (boolean, data point belongs to a trip from/to EU)
     - `identifier` (number, unique vessel identifier)
     - `latitude` (number, vessel lat-location)
     - `longitude` (number, vessel lon-location)
@@ -19,7 +18,6 @@
     - `identifier` (number, unique vessel identifier, same as in `cartodb_minihourly`)
     - `teu` (number, in twenty-foot equivalent units)
     - `vessel_group` (string, vessel group)
-    - `was_eu` (boolean, vessel did at least one EU trip in that year)
 
 * `ecas_no_continent.zip` provides the geometry of ECAs (emission control areas). Note that this version has minor inaccuracies along the coast line. Imported columns are:
     - `cartodb_id` (row number, created on data import by CartoDB)
