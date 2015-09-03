@@ -8,6 +8,13 @@ cd ~/shipviz/cartoDB/utils/installation/
 ./cartoDB_install.sh
 source ~/.bashrc
 ./cartoDB_run.sh
+
+```
+
+The default user created by this scripts is called development. CartoDB creates the new users with only 10GB space in the database and limitations on number of rows a table can have and how many things can be ingested at once. It'd be a nice idea to changes those values with something like this:
+
+```
+rake cartodb:set_custom_limits_for_user[development,157286400000,10000000,10]
 ```
 
 If the server connection is reset for whatever reason and **CartoDB needs to be re-run**, the best solution is to restart the virtual machine, open a terminal, and run:
