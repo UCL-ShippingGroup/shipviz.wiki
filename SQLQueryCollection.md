@@ -9,6 +9,7 @@
     - `longitude` (number, vessel lon-location)
     - `speed` (number, vessel speed)
     - `time` (date, reporting time)
+    - `total_co2`(number, emitted co2 within that hour)
 
 * `cartodb_minivessel.csv` provides static data about vessels, imported columns are:
     - `cartodb_id` (row number, created on data import by CartoDB)
