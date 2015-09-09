@@ -1,5 +1,6 @@
 * [[ShipViz use cases|ShipVizUseCases]]
 * [[CartoDB]]
+* [[Latest CartoDB|LatestCartoDB]]
 * [[PgAdmin]]
 * [[QGIS]]
 * [[ShipViz Tutorial|ShipVizTutorial]]
