@@ -1,5 +1,7 @@
 * [Installation instructions](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBInstallation) I wrote.
 
+* [Remote access configuration](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBRemote).
+
 * [CartoDB repo and official installation instructions](https://github.com/CartoDB/cartodb).
 
 * Some notes on [CartoDB Performance](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBPerformance) with ShipViz data.
