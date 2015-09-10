@@ -22,3 +22,16 @@ Look for the first appearance of a "host" variable and change it from ```'127.0.
 Same as with CartoDB-SQL-API: Look for the first appearance of a "host" variable and change it from ```'127.0.0.1'``` to ```''```. Otherwise it'll only accept connections from localhost!
 
 Once all these changes are gone, restart all the services. See [here](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBRestart).
+
+
+## At the client (computer that wants to connect to server with IP _X.X.X.X_)
+
+Computer in our LAN can access the server login page by just entering this URL in their browser:
+```http://X.X.X.X:3000/login```
+
+When entering login information, they'll be redirected to http://_username_.localhost.lan/dashboard, which will then disconnect from the remote server due to the misleading reference to localhost.
+In order to avoid this problem, a DNS server needs to be configured to assign an internal domain to the server so that other computer in the LAN can successfully be redirected to it. Since this is not possible at the moment, the only work around is to change the client machine's file contents for ```/etc/hosts``` (in Windows ```C:\Windows\System32\drivers\etc\hosts```). You need to add a line to map the IP of the machine serving CartoDB to _username_.localhost.lan, like this:
+
+```X.X.X.X username.localhost.lan localhost.lan```
+
+This should suffice to redirect the client computer to the correct CartoDB sites.
