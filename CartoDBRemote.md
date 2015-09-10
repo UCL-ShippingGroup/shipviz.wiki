@@ -27,8 +27,7 @@ Once all these changes are gone, restart all the services. See [here](https://gi
 ## At the client (computer that wants to connect to server with IP _X.X.X.X_)
 
 Computer in our LAN can access the server login page by just entering this URL in their browser:
-
-```http://X.X.X.X:3000/login```
+http://X.X.X.X:3000/login
 
 
 When entering login information, they'll be redirected to http://username.localhost.lan/dashboard, which will then disconnect from the remote server due to the misleading reference to localhost.
