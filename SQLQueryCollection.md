@@ -58,3 +58,6 @@ SELECT cartodb_id,
 ST_Transform(ST_Buffer(the_geom,1), 3857) as the_geom_webmercator
 FROM ecas_no_continent
 ```
+
+#### Make lines out of points
+See [here](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBMakeline)
