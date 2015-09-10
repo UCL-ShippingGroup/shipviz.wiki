@@ -43,17 +43,10 @@ RAILS_ENV=development bundle exec rails server
 #Start resque - This is the task importer to load data, etc.
 RAILS_ENV=development bundle exec ./script/resque
 
-```
-
-
-For reference, see the contents of
+#Wait until everything is running (just a few seconds normally) and run
+firefox http://development.localhost.lan:3000/login &
 
 ```
-cd ~/shipviz/cartoDB/utils/installation/
-./cartoDB_run.sh
-```
-
-as well, but they contain extra stuff that doesn't need to be re-run every time. 
 
 This will open the browser automatically. If the page doesn't load, it might be because the server is taking a little longer to load, so wait for the terminal to display a message like:
 
