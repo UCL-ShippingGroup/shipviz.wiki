@@ -18,12 +18,42 @@ rake cartodb:set_custom_limits_for_user[development,157286400000,10000000,10]
 ```
 
 
-If the server connection is reset for whatever reason and **CartoDB needs to be re-run**, the best solution is to restart the virtual machine, open a terminal, and run:
+If the server connection is reset for whatever reason and **CartoDB needs to be re-run**, the best solution is to run the following:
+
+```
+#Start CartoDB SQL API
+cd ~/CartoDB-SQL-API/
+node app.js development &
+
+#Start tiling API
+cd ~/Windshaft-cartodb/
+node app.js development &
+
+#Start redis server that allows connection to CartoDB SQL API and Windshaft
+sudo service redis-server start
+#or, if already started:
+sudo service redis-server restart
+
+#Go to CartoDB repo folder because the following commands need to be run from the same place where the Gemfile is
+cd ~/cartodb
+
+#Start rails server - This is the HTTP server that serves the CartoDB website pages
+RAILS_ENV=development bundle exec rails server
+
+#Start resque - This is the task importer to load data, etc.
+RAILS_ENV=development bundle exec ./script/resque
+
+```
+
+
+For reference, see the contents of
 
 ```
 cd ~/shipviz/cartoDB/utils/installation/
 ./cartoDB_run.sh
 ```
+
+as well, but they contain extra stuff that doesn't need to be re-run every time. 
 
 This will open the browser automatically. If the page doesn't load, it might be because the server is taking a little longer to load, so wait for the terminal to display a message like:
 
