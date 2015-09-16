@@ -11,7 +11,7 @@ source ~/.bashrc
 
 ```
 
-The default user created by this scripts is called development. CartoDB creates the new users with only 10GB space in the database and limitations on number of rows a table can have and how many things can be ingested at once. It'd be a nice idea to changes those values with something like this:
+The default user created by this scripts is called development. CartoDB creates the new users with only 10GB space in the database and limitations on number of rows a table can have and how many things can be ingested at once. Those values can be changed using the order [`user_name`, `import_file_size`, `table_row_count`, `concurrent_imports`] in the following command:
 
 ```
 rake cartodb:set_custom_limits_for_user[development,157286400000,10000000,10]
