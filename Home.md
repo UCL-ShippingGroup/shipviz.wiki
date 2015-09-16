@@ -11,3 +11,5 @@
 
 ##### How to use ShipViz?
 There is a [tutorial](https://github.com/UCL-ShippingGroup/shipviz/wiki/ShipVizTutorial) available that runs through a number of use cases. All SQL snippets are acessible via the [SQL query collection](https://github.com/UCL-ShippingGroup/shipviz/wiki/SQLQueryCollection), see links on the right-hand side.
+
+For further information, have a look at the CartoDB [tips and tricks](http://docs.cartodb.com/tips-and-tricks.html).
