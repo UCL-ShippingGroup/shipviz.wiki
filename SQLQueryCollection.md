@@ -61,3 +61,25 @@ FROM ecas_no_continent
 
 #### Make lines out of points
 See [here](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBMakeline)
+
+#### Change column data type
+
+The data type of a column can be changed either in the data view (entire dataset) by clicking on the drop-down menu below the column name or by writing an SQL query. See a few examples below, unfortunately it is not possible to run more than one query at once.
+
+```
+ALTER TABLE cartodb_minihourly 
+ALTER COLUMN "draught" TYPE double precision using draught::double precision;
+ALTER TABLE cartodb_minihourly
+ALTER COLUMN "imo" TYPE integer using imo::integer;
+ALTER TABLE cartodb_minihourly 
+ALTER COLUMN "time" TYPE timestamp without time zone USING to_date(time, 'YYYY-MM-DD HH24:MI:SS');
+```
+
+#### Insert column 
+
+A column can be inserted either by clicking the 'add colunm' field in the data view (bottom right) or by SQL query. The latter can be advantageous if the data type is not supported in the drop-down menu. For example, a number will always be cast as double precision, however it is possible to have integers as well (in the underlying postgres table, `cartodb_id` is handled as an integer). 
+
+``` 
+ALTER TABLE cartodb_minihourly
+ADD COLUMN eu_trip boolean
+```
