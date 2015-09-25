@@ -9,11 +9,11 @@ The continents shapefile has been used to filter out the part of the ECAs that i
 
 1. Open QGIS.
 1. Import [the unfiltered ECAs shapefile](https://github.com/UCL-ShippingGroup/shipviz/blob/master/examples/ECA/areas/ECAs.shp): Layer -> Add Layer -> Add Vector Layer. Browse for "ECAs.shp". 
-1. Repeat process for [the continents shapefile](https://github.com/UCL-ShippingGroup/shipviz/blob/master/examples /ECA/areas/continents/continent.shp).
+1. Repeat process for [the continents shapefile](https://github.com/UCL-ShippingGroup/shipviz/blob/master/examples/ECA/areas/continents/continent.shp).
 1. To __remove the continental area from the ECAs__: Vector -> Geoprocessing Tools -> Difference. Select the continent layer as input and the ECAs layer as difference. Save the results in another shapefile and click OK.
 
 That's it!
 
 These are the 6 ECAs displayed in QGIS:
 
-![ECAs_displayed_at_QGIS](https://raw.githubusercontent.com/UCL-ShippingGroup/shipviz/master/ECA/areas/ECAs_QGIS.png)
+![ECAs_displayed_at_QGIS](https://raw.githubusercontent.com/UCL-ShippingGroup/shipviz/master/examples/ECA/areas/ECAs_QGIS.png)
