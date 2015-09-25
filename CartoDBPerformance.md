@@ -1,4 +1,4 @@
-Some test files with a different number of rows can be found [here](https://github.com/UCL-ShippingGroup/shipviz/tree/master/cartoDB/utils/sample_data).
+Some test files with a different number of rows can be found [here](https://github.com/UCL-ShippingGroup/shipviz/tree/master/data).
 
 Note: Files > 100MB can't be uploaded to GitHub, so the biggest csv files can't be uploaded.
 
