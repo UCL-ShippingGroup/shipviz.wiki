@@ -1,4 +1,4 @@
-To access an installation of CartoDB running in development mode (default environment from the instructions), some configuration files need changing:
+To access an installation of CartoDB in development mode (default mode from instructions) in our server at the UCL Energy Institute, some configuration files need changing:
 
 Note: To know the IP of the server, do ```ifconfig``` and look for ethic and the IP will be right after ```inet addr:``` in the form _X.X.X.X_.
 
