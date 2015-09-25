@@ -19,7 +19,7 @@ Points | Vessels | Ingestion time | Vis Quality | CartoDB dataset size | Comment
 300K | ? | 2m | Very Good | ? | | [vessels300K.csv](https://github.com/UCL-ShippingGroup/shipviz/blob/master/cartoDB/utils/sample_data/vessels300k.csv) 
 400K | ? | 2.5m | Very Good | 62MB | | [vessels400K.csv](https://github.com/UCL-ShippingGroup/shipviz/blob/master/cartoDB/utils/sample_data/vessels400k.csv) 
 500K | ? | 3m |  Good | 78MB | | [vessels500K.csv](https://github.com/UCL-ShippingGroup/shipviz/blob/master/cartoDB/utils/sample_data/vessels500k.csv) 
-600K | ? | 3.5m | Good | ? | Gave "Too many rows error", had to change settings with rake | [vessels600K.csv](https://github.com/UCL-ShippingGroup/shipviz/blob/master/cartoDB/utils/sample_data/vessels600k.csv) 
+600K | ? | 3.5m | Good | ? | Gave "Too many rows error", had to change settings with rake | [vessels600K.csv](https://github.com/UCL-ShippingGroup/shipviz/blob/master/cartoDB/data/vessels600k.csv) 
 700K | 188 | 4m | Slowish to load | ? | | [vessels700K.csv](https://github.com/UCL-ShippingGroup/shipviz/blob/master/cartoDB/utils/sample_data/vessels700k.csv) 
 800K | 202 | 4.5m | Slowish to load | 109MB | | [vessels800K.csv](https://github.com/UCL-ShippingGroup/shipviz/blob/master/cartoDB/utils/sample_data/vessels800k.csv)
 900K | 218 | 5m | Slowish to load | 126MB | | [vessels900K.csv](https://github.com/UCL-ShippingGroup/shipviz/blob/master/cartoDB/utils/sample_data/vessels900k.csv) 
