@@ -1,4 +1,4 @@
-* [Installation instructions](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBInstallation) I wrote.
+* [Installation instructions](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBInstallation) I wrote. Note I did this before CartoDB released a very good set of installation instructions. For the latest version of CartoDB, follow [their new instructions](http://cartodb.readthedocs.org/en/latest/install.html) instead of mine ones.
 
 * [Remote access configuration](https://github.com/UCL-ShippingGroup/shipviz/wiki/CartoDBRemote).
 
