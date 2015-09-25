@@ -1,7 +1,7 @@
 * [[ShipViz Tutorial|ShipVizTutorial]]
 * [[ShipViz use cases|ShipVizUseCases]]
+* [[SQL Query Collection|SQLQueryCollection]]
 * [[CartoDB]]
 * [[ChartJS]]
 * [[PgAdmin]]
 * [[QGIS]]
-* [[SQL Query Collection|SQLQueryCollection]]
