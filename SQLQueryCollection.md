@@ -103,6 +103,7 @@ INSERT into spatial_ref_sys (srid, auth_name, auth_srid, proj4text, srtext) valu
 Then choose a central point where you want all the points to link to, and execute this query:
 
 ```
+UPDATE table
 SET the_geom =
    ST_Transform(
      ST_Segmentize(
