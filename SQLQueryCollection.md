@@ -108,7 +108,7 @@ SET the_geom =
    ST_Transform(
      ST_Segmentize(
        ST_MakeLine(
-         ST_Transform(my_table.the_geom, 953027),
+         ST_Transform(table.the_geom, 953027),
          ST_Transform(CDB_LatLng(central_lat, central_lon), 953027)
        ), 
        100000
